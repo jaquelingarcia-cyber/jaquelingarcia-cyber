@@ -9,7 +9,7 @@
 
 I'm an Industrial Engineer and **Second-Party Management Systems Lead at The Quality Alliance**. I connect strategy, people and technology to build more reliable processes, strengthen management systems and drive continuous improvement.
 
-<img src="./assets/focus.svg" width="100%" alt="My mission: making complex processes work better. My approach: people, processes and technology. Focus: supplier audits, management systems, automation, digital transformation, business analytics and applied AI.">
+<img src="./assets/focus-compact.svg" width="100%" alt="My mission: making complex processes work better. My approach: people, processes and technology. Focus: supplier audits, management systems, automation, digital transformation, business analytics and applied AI.">
 
 ## Technology ecosystem
 
