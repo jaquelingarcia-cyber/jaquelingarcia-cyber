@@ -17,9 +17,7 @@ I'm an Industrial Engineer and **Second-Party Management Systems Lead at The Qua
 
 ## What I'm working on
 
-| **01 — Digital systems** | **02 — Applied AI** | **03 — Analytics** |
-| :--- | :--- | :--- |
-| Workflow automation and operational traceability | Intelligent assistants and business solutions | Performance indicators and strategic insights |
+<img src="./assets/projects.svg" width="100%" alt="Digital systems: connected workflows and reliable operations. Applied AI: exploring AI assistants and smarter business support. Data and analytics: performance indicators and actionable strategic insights. Illustrative interfaces.">
 
 ## Beyond work
 
