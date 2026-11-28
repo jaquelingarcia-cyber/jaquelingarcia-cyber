@@ -1,56 +1,53 @@
-<p align="center"><img src="./assets/banner.svg" alt="Jaquelin García Sánchez — Industrial Engineer and Second-Party Management Systems Lead" width="100%"></p>
+<p align="center"><img src="./assets/banner.svg" width="100%" alt="Jaquelin García Sánchez | Industrial Engineer | Second-Party Management Systems Lead"></p>
 
-<h2 align="center">Engineering better processes. Building smarter solutions.</h2>
-<p align="center">Connecting people, processes and technology.</p>
-<p align="center">
-<a href="https://www.linkedin.com/in/garc%C3%ADa-s%C3%A1nchez-jaquelin/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
-<img alt="Mexico City" src="https://img.shields.io/badge/Based%20in-Mexico%20City-14394A?style=for-the-badge">
-</p>
+<p align="center"><strong>OPERATIONAL EXCELLENCE &nbsp;·&nbsp; DIGITAL TRANSFORMATION &nbsp;·&nbsp; STRATEGIC LEADERSHIP</strong></p>
+<p align="center"><a href="https://www.linkedin.com/in/garc%C3%ADa-s%C3%A1nchez-jaquelin/">LinkedIn ↗</a> &nbsp;|&nbsp; Mexico City, Mexico</p>
 
-## About me
+---
 
-I'm an Industrial Engineer and **Second-Party Management Systems Lead at The Quality Alliance**, passionate about bridging business strategy, technology and continuous improvement.
+## 01 / Professional profile
 
-I lead supplier evaluation and audit projects, with a focus on operational excellence, risk-based decision-making and the digitalization of management systems. I believe technology is most valuable when it makes processes simpler, smarter and more reliable.
+Industrial Engineer and **Second-Party Management Systems Lead at The Quality Alliance**. I lead supplier audit and evaluation initiatives, connecting operational requirements with risk-based decision-making, continuous improvement and digital transformation.
 
-## Professional focus
+My focus is on designing reliable processes, strengthening management systems and translating business needs into practical, scalable technology solutions.
 
-| Business & leadership | Technology & innovation |
-| --- | --- |
-| Management systems & supplier audits | Process automation |
-| Continuous improvement | Digital transformation |
-| Strategic leadership | AI-powered business solutions |
-| Performance & risk management | Data analytics & business intelligence |
+## 02 / Strategic focus
 
-## Tools & technologies
+| Discipline | Focus |
+| :--- | :--- |
+| **Management systems & assurance** | Second-party audits, supplier evaluation and risk-based controls |
+| **Operational excellence** | Process design, standardization and continuous improvement |
+| **Digital transformation** | Workflow automation, operational traceability and systems integration |
+| **Data & intelligence** | Performance indicators, business analytics and applied AI |
+| **Leadership** | Project coordination, team development and execution |
+
+## 03 / Innovation agenda
+
+**Digital management systems**  
+Streamlining business workflows and strengthening the visibility and traceability of operational information.
+
+**Applied artificial intelligence**  
+Exploring intelligent assistants and automation to support business operations and customer experience.
+
+**Data-driven management**  
+Connecting performance indicators with actionable insights to support strategic decisions.
+
+## 04 / Technology ecosystem
 
 <p>
-<img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white">
-<img alt="Google Apps Script" src="https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=for-the-badge&amp;logo=googleappsscript&amp;logoColor=white">
-<img alt="Google Sheets" src="https://img.shields.io/badge/Google%20Sheets-188038?style=for-the-badge&amp;logo=googlesheets&amp;logoColor=white">
-<img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&amp;logoColor=black">
+<img alt="GitHub" src="https://img.shields.io/badge/GitHub-172e3b?style=flat-square&amp;logo=github&amp;logoColor=white">
+<img alt="Google Apps Script" src="https://img.shields.io/badge/Google%20Apps%20Script-172e3b?style=flat-square&amp;logo=googleappsscript&amp;logoColor=white">
+<img alt="Google Sheets" src="https://img.shields.io/badge/Google%20Sheets-172e3b?style=flat-square&amp;logo=googlesheets&amp;logoColor=white">
+<img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-172e3b?style=flat-square">
 </p>
 
-**Currently exploring**
+**Areas of ongoing development:** JavaScript · Software architecture · API integrations · Cloud platforms · AI agents
 
-<p>
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black">
-<img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=white">
-<img alt="AI agents" src="https://img.shields.io/badge/AI%20Agents-14394A?style=for-the-badge">
-<img alt="API integrations" src="https://img.shields.io/badge/API%20Integrations-0F766E?style=for-the-badge">
-</p>
+## 05 / Leadership philosophy
 
-## What I'm building & exploring
-
-- **Digital management systems** — Streamlining workflows and improving operational traceability.
-- **Intelligent automation** — Exploring AI assistants and practical business applications.
-- **Data-driven management** — Turning performance indicators into actionable insights.
-
-## Beyond technology
-
-🏀 Basketball team captain, lifelong learner and a believer in leadership through action.
+I believe in leading with purpose, developing people and creating systems that enable teams to perform at their best. As a basketball team captain, I bring the same commitment to collaboration, discipline and collective growth to my professional work.
 
 ---
 
 <p align="center"><strong>Think strategically. Build intelligently. Lead with purpose.</strong></p>
-<p align="center"><a href="https://www.linkedin.com/in/garc%C3%ADa-s%C3%A1nchez-jaquelin/">Let's connect on LinkedIn</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/garc%C3%ADa-s%C3%A1nchez-jaquelin/">Connect with me on LinkedIn</a></p>
