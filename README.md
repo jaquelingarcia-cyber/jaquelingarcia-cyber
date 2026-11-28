@@ -13,20 +13,7 @@ I'm an Industrial Engineer and **Second-Party Management Systems Lead at The Qua
 
 ## Technology ecosystem
 
-<p align="center">
-<img src="https://img.shields.io/badge/GitHub-171C2C?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
-<img src="https://img.shields.io/badge/Apps%20Script-171C2C?style=for-the-badge&amp;logo=googleappsscript&amp;logoColor=8AB4F8" alt="Google Apps Script">
-<img src="https://img.shields.io/badge/Google%20Sheets-171C2C?style=for-the-badge&amp;logo=googlesheets&amp;logoColor=34A853" alt="Google Sheets">
-<img src="https://img.shields.io/badge/Power%20BI-171C2C?style=for-the-badge&amp;logoColor=F2C811" alt="Power BI">
-</p>
-<p align="center"><strong>Currently exploring</strong></p>
-<p align="center">
-<img src="https://img.shields.io/badge/JavaScript-252040?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript">
-<img src="https://img.shields.io/badge/Cloudflare-252040?style=flat-square&amp;logo=cloudflare&amp;logoColor=F38020" alt="Cloudflare">
-<img src="https://img.shields.io/badge/AI%20Agents-252040?style=flat-square" alt="AI agents">
-<img src="https://img.shields.io/badge/API%20Integrations-252040?style=flat-square" alt="API integrations">
-<img src="https://img.shields.io/badge/Software%20Architecture-252040?style=flat-square" alt="Software architecture">
-</p>
+<img src="./assets/technology.svg" width="100%" alt="Core toolkit: GitHub, Google Apps Script, Google Sheets and Power BI. Currently exploring JavaScript, Cloudflare, AI agents, API integrations and software architecture.">
 
 ## What I'm working on
 
